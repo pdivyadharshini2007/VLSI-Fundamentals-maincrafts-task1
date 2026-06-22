@@ -48,7 +48,6 @@ This repository contains my submission for **Task 1** of the **Maincrafts Intern
 
 * `README.md`
 * `VLSI_Notes.pdf`
-* `Logisim_Circuits/`
 * `Screenshots/`
 
 
