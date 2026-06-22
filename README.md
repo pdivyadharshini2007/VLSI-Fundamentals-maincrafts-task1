@@ -1,6 +1,6 @@
 Task 1 – VLSI Fundamentals and Logisim Implementation
 
-Maincrafts Internship
+Maincrafts technology  Internship
 
 📌 Overview
 
